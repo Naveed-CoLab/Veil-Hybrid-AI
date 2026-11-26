@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+.firebase/
+.DS_Store
+google-services.json
+**/google-services.json
+env.local.txt
+
+# Claude desktop app outputs
+Claude outputs/
+firebase-debug.log
+*.log
+
+# Private planning notes (not part of the public project)
+CLAUDE.md

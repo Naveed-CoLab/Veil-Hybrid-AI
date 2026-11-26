@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "public": "web/dist",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "predeploy": ["npm --prefix web ci", "npm --prefix web run build"]
+  },
+  "firestore": {
+    "rules": "firebase/firestore.rules",
+    "indexes": "firebase/firestore.indexes.json"
+  },
+  "remoteconfig": {
+    "template": "firebase/remoteconfig.template.json"
+  }
+}

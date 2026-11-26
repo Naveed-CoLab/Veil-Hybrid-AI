@@ -1,0 +1,1154 @@
+[
+  {
+    "id": 1,
+    "text": "Patient: Oluwaseun Moreno\nMRN: 34765904\nSeen on 24/09/2026. Oluwaseun is a 54-year-old with type 2 diabetes on Metformin 500 mg twice daily. HbA1c 8.9%. Feet examined, no ulcers. Daughter Rahul helps with medicines. Plan: add Sitagliptin, review in 3 months. Contact +44 7700 634979.",
+    "entities": [
+      {
+        "start": 9,
+        "end": 25,
+        "type": "NAME",
+        "text": "Oluwaseun Moreno"
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "type": "ID",
+        "text": "34765904"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "type": "DATE",
+        "text": "24/09/2026"
+      },
+      {
+        "start": 60,
+        "end": 69,
+        "type": "NAME",
+        "text": "Oluwaseun"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "type": "NAME",
+        "text": "Rahul"
+      },
+      {
+        "start": 267,
+        "end": 282,
+        "type": "PHONE",
+        "text": "+44 7700 634979"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Oluwaseun Petrova, 34F, admitted June 6, 2026 with fever and productive cough for 5 days. CXR: right lower lobe consolidation. Started Amoxicillin-clavulanate. Husband Mei Petrova at bedside. Discharged 2026-10-09. Follow up with Dr Tanaka in chest clinic in 6 weeks. Father has Parkinson's disease.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 9,
+        "type": "NAME",
+        "text": "Oluwaseun"
+      },
+      {
+        "start": 10,
+        "end": 17,
+        "type": "NAME",
+        "text": "Petrova"
+      },
+      {
+        "start": 33,
+        "end": 45,
+        "type": "DATE",
+        "text": "June 6, 2026"
+      },
+      {
+        "start": 168,
+        "end": 179,
+        "type": "NAME",
+        "text": "Mei Petrova"
+      },
+      {
+        "start": 203,
+        "end": 213,
+        "type": "DATE",
+        "text": "2026-10-09"
+      },
+      {
+        "start": 233,
+        "end": 239,
+        "type": "NAME",
+        "text": "Tanaka"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Antenatal visit 2026-10-07. Elena Khan (G2P1), 28 weeks. BP 142/94, trace protein. Lives at House No. 84, Street 21, Westbrook. Emergency contact: Mei Khan, 0300-2743010. Refer to Dr Mwangi for pre-eclampsia assessment.",
+    "entities": [
+      {
+        "start": 16,
+        "end": 26,
+        "type": "DATE",
+        "text": "2026-10-07"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "type": "NAME",
+        "text": "Elena Khan"
+      },
+      {
+        "start": 92,
+        "end": 115,
+        "type": "ADDRESS",
+        "text": "House No. 84, Street 21"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "type": "ADDRESS",
+        "text": "Westbrook"
+      },
+      {
+        "start": 147,
+        "end": 155,
+        "type": "NAME",
+        "text": "Mei Khan"
+      },
+      {
+        "start": 157,
+        "end": 169,
+        "type": "PHONE",
+        "text": "0300-2743010"
+      },
+      {
+        "start": 183,
+        "end": 189,
+        "type": "NAME",
+        "text": "Mwangi"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "text": "Referral from Dr Tanaka: Diego Qureshi presents with chest pain on exertion for 2 weeks, relieved by rest. ECG shows ST depression in V4-V6. Troponin negative x2. Known hypertension on Amlodipine. Please assess for angina. MRN: 11986445.",
+    "entities": [
+      {
+        "start": 17,
+        "end": 23,
+        "type": "NAME",
+        "text": "Tanaka"
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "type": "NAME",
+        "text": "Diego"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "type": "NAME",
+        "text": "Qureshi"
+      },
+      {
+        "start": 228,
+        "end": 236,
+        "type": "ID",
+        "text": "11986445"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "text": "Home visit 22 August 2026. Diego Malik, 93 years old, lives alone in Riverside. Fall at home, left hip pain, unable to bear weight. Son Daniel called ambulance. X-ray: neck of femur fracture. Email for updates: daniel.malik71@mailbox.example.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 25,
+        "type": "DATE",
+        "text": "22 August 2026"
+      },
+      {
+        "start": 27,
+        "end": 38,
+        "type": "NAME",
+        "text": "Diego Malik"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "type": "AGE",
+        "text": "93"
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "type": "ADDRESS",
+        "text": "Riverside"
+      },
+      {
+        "start": 136,
+        "end": 142,
+        "type": "NAME",
+        "text": "Daniel"
+      },
+      {
+        "start": 211,
+        "end": 241,
+        "type": "EMAIL",
+        "text": "daniel.malik71@mailbox.example"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "text": "Child: Rahul Lin, 4 years. Mother - Zainab. Fever 39.2 C for 2 days, rash on trunk, drinking well. No neck stiffness. Likely viral exanthem. Paracetamol as needed. Return if worse. Phone +92 321 6389876.",
+    "entities": [
+      {
+        "start": 7,
+        "end": 12,
+        "type": "NAME",
+        "text": "Rahul"
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "type": "NAME",
+        "text": "Lin"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "type": "NAME",
+        "text": "Zainab"
+      },
+      {
+        "start": 187,
+        "end": 202,
+        "type": "PHONE",
+        "text": "+92 321 6389876"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "text": "COPD exacerbation. Grace Khan reports increased breathlessness since 2026-04-03. Sats 88% on air. Started prednisolone 40 mg for 5 days and doxycycline. Inhaler technique reviewed by Nurse Wei. Lives at 591 Mill Road. MRN 4204750.",
+    "entities": [
+      {
+        "start": 19,
+        "end": 29,
+        "type": "NAME",
+        "text": "Grace Khan"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "type": "DATE",
+        "text": "2026-04-03"
+      },
+      {
+        "start": 189,
+        "end": 192,
+        "type": "NAME",
+        "text": "Wei"
+      },
+      {
+        "start": 203,
+        "end": 216,
+        "type": "ADDRESS",
+        "text": "591 Mill Road"
+      },
+      {
+        "start": 222,
+        "end": 229,
+        "type": "ID",
+        "text": "4204750"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Mental health review 23/05/2026. Wei reports low mood for 6 weeks after losing his job at the factory. PHQ-9 score 16. No suicidal thoughts. Wife Elena Abiola supportive. Started sertraline 50 mg. Review with Dr Brennan in 2 weeks.",
+    "entities": [
+      {
+        "start": 21,
+        "end": 31,
+        "type": "DATE",
+        "text": "23/05/2026"
+      },
+      {
+        "start": 33,
+        "end": 36,
+        "type": "NAME",
+        "text": "Wei"
+      },
+      {
+        "start": 146,
+        "end": 158,
+        "type": "NAME",
+        "text": "Elena Abiola"
+      },
+      {
+        "start": 212,
+        "end": 219,
+        "type": "NAME",
+        "text": "Brennan"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "text": "Wound check. Daniel Rossi (DOB 10 April 2026) post appendectomy day 7. Wound clean and dry, sutures removed. Daniel asked about returning to work on 13/08/2026. Advised light duties. MRN 5873208.",
+    "entities": [
+      {
+        "start": 13,
+        "end": 25,
+        "type": "NAME",
+        "text": "Daniel Rossi"
+      },
+      {
+        "start": 31,
+        "end": 44,
+        "type": "DATE",
+        "text": "10 April 2026"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "type": "NAME",
+        "text": "Daniel"
+      },
+      {
+        "start": 149,
+        "end": 159,
+        "type": "DATE",
+        "text": "13/08/2026"
+      },
+      {
+        "start": 187,
+        "end": 194,
+        "type": "ID",
+        "text": "5873208"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "text": "Dr Brennan reviewed Kwame Siddiqui today (19 June 2026) for Down syndrome annual health check. Thyroid function normal. Hearing test due. Carer: Grace Siddiqui, +92 321 2041759, grace.siddiqui64@mailbox.example.",
+    "entities": [
+      {
+        "start": 3,
+        "end": 10,
+        "type": "NAME",
+        "text": "Brennan"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "type": "NAME",
+        "text": "Kwame"
+      },
+      {
+        "start": 26,
+        "end": 34,
+        "type": "NAME",
+        "text": "Siddiqui"
+      },
+      {
+        "start": 42,
+        "end": 54,
+        "type": "DATE",
+        "text": "19 June 2026"
+      },
+      {
+        "start": 145,
+        "end": 159,
+        "type": "NAME",
+        "text": "Grace Siddiqui"
+      },
+      {
+        "start": 161,
+        "end": 176,
+        "type": "PHONE",
+        "text": "+92 321 2041759"
+      },
+      {
+        "start": 178,
+        "end": 210,
+        "type": "EMAIL",
+        "text": "grace.siddiqui64@mailbox.example"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "text": "Patient: Yusuf Ahmed\nMRN 2509292\nSeen on 2026-03-02. Yusuf is a 54-year-old with type 2 diabetes on Metformin 500 mg twice daily. HbA1c 8.9%. Feet examined, no ulcers. Daughter Grace helps with medicines. Plan: add Sitagliptin, review in 3 months. Contact +44 7700 061173.",
+    "entities": [
+      {
+        "start": 9,
+        "end": 20,
+        "type": "NAME",
+        "text": "Yusuf Ahmed"
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "type": "ID",
+        "text": "2509292"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "type": "DATE",
+        "text": "2026-03-02"
+      },
+      {
+        "start": 53,
+        "end": 58,
+        "type": "NAME",
+        "text": "Yusuf"
+      },
+      {
+        "start": 177,
+        "end": 182,
+        "type": "NAME",
+        "text": "Grace"
+      },
+      {
+        "start": 256,
+        "end": 271,
+        "type": "PHONE",
+        "text": "+44 7700 061173"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "text": "Daniel Sharma, 34F, admitted 2026-12-03 with fever and productive cough for 5 days. CXR: right lower lobe consolidation. Started Amoxicillin-clavulanate. Husband Diego Sharma at bedside. Discharged 27 January 2026. Follow up with Dr Tanaka in chest clinic in 6 weeks. Father has Parkinson's disease.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 6,
+        "type": "NAME",
+        "text": "Daniel"
+      },
+      {
+        "start": 7,
+        "end": 13,
+        "type": "NAME",
+        "text": "Sharma"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "type": "DATE",
+        "text": "2026-12-03"
+      },
+      {
+        "start": 162,
+        "end": 174,
+        "type": "NAME",
+        "text": "Diego Sharma"
+      },
+      {
+        "start": 198,
+        "end": 213,
+        "type": "DATE",
+        "text": "27 January 2026"
+      },
+      {
+        "start": 233,
+        "end": 239,
+        "type": "NAME",
+        "text": "Tanaka"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "text": "Antenatal visit 2026-02-28. Rahul Lin (G2P1), 28 weeks. BP 142/94, trace protein. Lives at House No. 221, Street 30, Clifton. Emergency contact: Lucas Lin, +44 7700 337594. Refer to Dr Farooq for pre-eclampsia assessment.",
+    "entities": [
+      {
+        "start": 16,
+        "end": 26,
+        "type": "DATE",
+        "text": "2026-02-28"
+      },
+      {
+        "start": 28,
+        "end": 37,
+        "type": "NAME",
+        "text": "Rahul Lin"
+      },
+      {
+        "start": 91,
+        "end": 115,
+        "type": "ADDRESS",
+        "text": "House No. 221, Street 30"
+      },
+      {
+        "start": 117,
+        "end": 124,
+        "type": "ADDRESS",
+        "text": "Clifton"
+      },
+      {
+        "start": 145,
+        "end": 154,
+        "type": "NAME",
+        "text": "Lucas Lin"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "type": "PHONE",
+        "text": "+44 7700 337594"
+      },
+      {
+        "start": 185,
+        "end": 191,
+        "type": "NAME",
+        "text": "Farooq"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "text": "Referral from Dr Iqbal: Oluwaseun Sharma presents with chest pain on exertion for 2 weeks, relieved by rest. ECG shows ST depression in V4-V6. Troponin negative x2. Known hypertension on Amlodipine. Please assess for angina. MRN: 02554783.",
+    "entities": [
+      {
+        "start": 17,
+        "end": 22,
+        "type": "NAME",
+        "text": "Iqbal"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "type": "NAME",
+        "text": "Oluwaseun"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "type": "NAME",
+        "text": "Sharma"
+      },
+      {
+        "start": 230,
+        "end": 238,
+        "type": "ID",
+        "text": "02554783"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "text": "Home visit 2026-02-26. Tariq Gonzalez, 99 years old, lives alone in Gulshan-e-Iqbal. Fall at home, left hip pain, unable to bear weight. Son Bilal called ambulance. X-ray: neck of femur fracture. Email for updates: bilal.gonzalez19@mailbox.example.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 21,
+        "type": "DATE",
+        "text": "2026-02-26"
+      },
+      {
+        "start": 23,
+        "end": 37,
+        "type": "NAME",
+        "text": "Tariq Gonzalez"
+      },
+      {
+        "start": 39,
+        "end": 41,
+        "type": "AGE",
+        "text": "99"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "type": "ADDRESS",
+        "text": "Gulshan-e-Iqbal"
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "type": "NAME",
+        "text": "Bilal"
+      },
+      {
+        "start": 215,
+        "end": 247,
+        "type": "EMAIL",
+        "text": "bilal.gonzalez19@mailbox.example"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "text": "Child: Hana Siddiqui, 4 years. Mother - Grace. Fever 39.2 C for 2 days, rash on trunk, drinking well. No neck stiffness. Likely viral exanthem. Paracetamol as needed. Return if worse. Phone +44 7700 287771.",
+    "entities": [
+      {
+        "start": 7,
+        "end": 11,
+        "type": "NAME",
+        "text": "Hana"
+      },
+      {
+        "start": 12,
+        "end": 20,
+        "type": "NAME",
+        "text": "Siddiqui"
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "type": "NAME",
+        "text": "Grace"
+      },
+      {
+        "start": 190,
+        "end": 205,
+        "type": "PHONE",
+        "text": "+44 7700 287771"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "text": "COPD exacerbation. Sofia Lin reports increased breathlessness since 9 May 2026. Sats 88% on air. Started prednisolone 40 mg for 5 days and doxycycline. Inhaler technique reviewed by Nurse Elena. Lives at House No. 360, Street 27. MRN 0736823.",
+    "entities": [
+      {
+        "start": 19,
+        "end": 28,
+        "type": "NAME",
+        "text": "Sofia Lin"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "type": "DATE",
+        "text": "9 May 2026"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "type": "NAME",
+        "text": "Elena"
+      },
+      {
+        "start": 204,
+        "end": 228,
+        "type": "ADDRESS",
+        "text": "House No. 360, Street 27"
+      },
+      {
+        "start": 234,
+        "end": 241,
+        "type": "ID",
+        "text": "0736823"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "text": "Mental health review 26/10/2026. Amina reports low mood for 6 weeks after losing his job at the factory. PHQ-9 score 16. No suicidal thoughts. Wife Yusuf Adeyemi supportive. Started sertraline 50 mg. Review with Dr Okoye in 2 weeks.",
+    "entities": [
+      {
+        "start": 21,
+        "end": 31,
+        "type": "DATE",
+        "text": "26/10/2026"
+      },
+      {
+        "start": 33,
+        "end": 38,
+        "type": "NAME",
+        "text": "Amina"
+      },
+      {
+        "start": 148,
+        "end": 161,
+        "type": "NAME",
+        "text": "Yusuf Adeyemi"
+      },
+      {
+        "start": 215,
+        "end": 220,
+        "type": "NAME",
+        "text": "Okoye"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "text": "Wound check. Samuel Osei (DOB 24 August 2026) post appendectomy day 7. Wound clean and dry, sutures removed. Samuel asked about returning to work on November 26, 2026. Advised light duties. MRN: 12780484.",
+    "entities": [
+      {
+        "start": 13,
+        "end": 24,
+        "type": "NAME",
+        "text": "Samuel Osei"
+      },
+      {
+        "start": 30,
+        "end": 44,
+        "type": "DATE",
+        "text": "24 August 2026"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "type": "NAME",
+        "text": "Samuel"
+      },
+      {
+        "start": 149,
+        "end": 166,
+        "type": "DATE",
+        "text": "November 26, 2026"
+      },
+      {
+        "start": 195,
+        "end": 203,
+        "type": "ID",
+        "text": "12780484"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "text": "Dr Brennan reviewed Zainab Chen today (18 April 2026) for Down syndrome annual health check. Thyroid function normal. Hearing test due. Carer: Amina Chen, 0300-0554489, amina.chen29@mailbox.example.",
+    "entities": [
+      {
+        "start": 3,
+        "end": 10,
+        "type": "NAME",
+        "text": "Brennan"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "type": "NAME",
+        "text": "Zainab"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "type": "NAME",
+        "text": "Chen"
+      },
+      {
+        "start": 39,
+        "end": 52,
+        "type": "DATE",
+        "text": "18 April 2026"
+      },
+      {
+        "start": 143,
+        "end": 153,
+        "type": "NAME",
+        "text": "Amina Chen"
+      },
+      {
+        "start": 155,
+        "end": 167,
+        "type": "PHONE",
+        "text": "0300-0554489"
+      },
+      {
+        "start": 169,
+        "end": 197,
+        "type": "EMAIL",
+        "text": "amina.chen29@mailbox.example"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "text": "Patient: Fatima Raman\nHospital No. 200765\nSeen on 23/02/2026. Fatima is a 54-year-old with type 2 diabetes on Metformin 500 mg twice daily. HbA1c 8.9%. Feet examined, no ulcers. Daughter Fatima helps with medicines. Plan: add Sitagliptin, review in 3 months. Contact +92 321 3947785.",
+    "entities": [
+      {
+        "start": 9,
+        "end": 21,
+        "type": "NAME",
+        "text": "Fatima Raman"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "type": "ID",
+        "text": "200765"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "type": "DATE",
+        "text": "23/02/2026"
+      },
+      {
+        "start": 62,
+        "end": 68,
+        "type": "NAME",
+        "text": "Fatima"
+      },
+      {
+        "start": 187,
+        "end": 193,
+        "type": "NAME",
+        "text": "Fatima"
+      },
+      {
+        "start": 267,
+        "end": 282,
+        "type": "PHONE",
+        "text": "+92 321 3947785"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "text": "Tariq Lin, 34F, admitted 23 November 2026 with fever and productive cough for 5 days. CXR: right lower lobe consolidation. Started Amoxicillin-clavulanate. Husband Rahul Lin at bedside. Discharged June 9, 2026. Follow up with Dr Okoye in chest clinic in 6 weeks. Father has Parkinson's disease.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "type": "NAME",
+        "text": "Tariq"
+      },
+      {
+        "start": 6,
+        "end": 9,
+        "type": "NAME",
+        "text": "Lin"
+      },
+      {
+        "start": 25,
+        "end": 41,
+        "type": "DATE",
+        "text": "23 November 2026"
+      },
+      {
+        "start": 164,
+        "end": 173,
+        "type": "NAME",
+        "text": "Rahul Lin"
+      },
+      {
+        "start": 197,
+        "end": 209,
+        "type": "DATE",
+        "text": "June 9, 2026"
+      },
+      {
+        "start": 229,
+        "end": 234,
+        "type": "NAME",
+        "text": "Okoye"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "text": "Antenatal visit 26 May 2026. Hana Moreno (G2P1), 28 weeks. BP 142/94, trace protein. Lives at House No. 274, Street 19, Clifton. Emergency contact: Elena Moreno, +44 7700 015826. Refer to Dr Lindqvist for pre-eclampsia assessment.",
+    "entities": [
+      {
+        "start": 16,
+        "end": 27,
+        "type": "DATE",
+        "text": "26 May 2026"
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "type": "NAME",
+        "text": "Hana Moreno"
+      },
+      {
+        "start": 94,
+        "end": 118,
+        "type": "ADDRESS",
+        "text": "House No. 274, Street 19"
+      },
+      {
+        "start": 120,
+        "end": 127,
+        "type": "ADDRESS",
+        "text": "Clifton"
+      },
+      {
+        "start": 148,
+        "end": 160,
+        "type": "NAME",
+        "text": "Elena Moreno"
+      },
+      {
+        "start": 162,
+        "end": 177,
+        "type": "PHONE",
+        "text": "+44 7700 015826"
+      },
+      {
+        "start": 191,
+        "end": 200,
+        "type": "NAME",
+        "text": "Lindqvist"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "text": "Referral from Dr Farooq: Zainab Moreno presents with chest pain on exertion for 2 weeks, relieved by rest. ECG shows ST depression in V4-V6. Troponin negative x2. Known hypertension on Amlodipine. Please assess for angina. MRN 8349245.",
+    "entities": [
+      {
+        "start": 17,
+        "end": 23,
+        "type": "NAME",
+        "text": "Farooq"
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "type": "NAME",
+        "text": "Zainab"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "type": "NAME",
+        "text": "Moreno"
+      },
+      {
+        "start": 227,
+        "end": 234,
+        "type": "ID",
+        "text": "8349245"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "text": "Home visit 14/04/2026. Rahul Sharma, 96 years old, lives alone in Riverside. Fall at home, left hip pain, unable to bear weight. Son Yusuf called ambulance. X-ray: neck of femur fracture. Email for updates: yusuf.sharma85@mailbox.example.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 21,
+        "type": "DATE",
+        "text": "14/04/2026"
+      },
+      {
+        "start": 23,
+        "end": 35,
+        "type": "NAME",
+        "text": "Rahul Sharma"
+      },
+      {
+        "start": 37,
+        "end": 39,
+        "type": "AGE",
+        "text": "96"
+      },
+      {
+        "start": 66,
+        "end": 75,
+        "type": "ADDRESS",
+        "text": "Riverside"
+      },
+      {
+        "start": 133,
+        "end": 138,
+        "type": "NAME",
+        "text": "Yusuf"
+      },
+      {
+        "start": 207,
+        "end": 237,
+        "type": "EMAIL",
+        "text": "yusuf.sharma85@mailbox.example"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "text": "Child: Hana Sharma, 4 years. Mother - Fatima. Fever 39.2 C for 2 days, rash on trunk, drinking well. No neck stiffness. Likely viral exanthem. Paracetamol as needed. Return if worse. Phone +92 321 1174936.",
+    "entities": [
+      {
+        "start": 7,
+        "end": 11,
+        "type": "NAME",
+        "text": "Hana"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "type": "NAME",
+        "text": "Sharma"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "type": "NAME",
+        "text": "Fatima"
+      },
+      {
+        "start": 189,
+        "end": 204,
+        "type": "PHONE",
+        "text": "+92 321 1174936"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "text": "COPD exacerbation. Kwame Lin reports increased breathlessness since 2026-04-05. Sats 88% on air. Started prednisolone 40 mg for 5 days and doxycycline. Inhaler technique reviewed by Nurse Grace. Lives at House No. 180, Street 11. MRN: 88752217.",
+    "entities": [
+      {
+        "start": 19,
+        "end": 28,
+        "type": "NAME",
+        "text": "Kwame Lin"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "type": "DATE",
+        "text": "2026-04-05"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "type": "NAME",
+        "text": "Grace"
+      },
+      {
+        "start": 204,
+        "end": 228,
+        "type": "ADDRESS",
+        "text": "House No. 180, Street 11"
+      },
+      {
+        "start": 235,
+        "end": 243,
+        "type": "ID",
+        "text": "88752217"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "text": "Mental health review August 21, 2026. Diego reports low mood for 6 weeks after losing his job at the factory. PHQ-9 score 16. No suicidal thoughts. Wife Grace Moreno supportive. Started sertraline 50 mg. Review with Dr Haddad in 2 weeks.",
+    "entities": [
+      {
+        "start": 21,
+        "end": 36,
+        "type": "DATE",
+        "text": "August 21, 2026"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "type": "NAME",
+        "text": "Diego"
+      },
+      {
+        "start": 153,
+        "end": 165,
+        "type": "NAME",
+        "text": "Grace Moreno"
+      },
+      {
+        "start": 219,
+        "end": 225,
+        "type": "NAME",
+        "text": "Haddad"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "text": "Wound check. Rahul Rossi (DOB 26/12/2026) post appendectomy day 7. Wound clean and dry, sutures removed. Rahul asked about returning to work on December 16, 2026. Advised light duties. MRN: 76365667.",
+    "entities": [
+      {
+        "start": 13,
+        "end": 24,
+        "type": "NAME",
+        "text": "Rahul Rossi"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "type": "DATE",
+        "text": "26/12/2026"
+      },
+      {
+        "start": 105,
+        "end": 110,
+        "type": "NAME",
+        "text": "Rahul"
+      },
+      {
+        "start": 144,
+        "end": 161,
+        "type": "DATE",
+        "text": "December 16, 2026"
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "type": "ID",
+        "text": "76365667"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "text": "Dr Farooq reviewed Daniel Osei today (August 10, 2026) for Down syndrome annual health check. Thyroid function normal. Hearing test due. Carer: Oluwaseun Osei, +92 321 4723962, oluwaseun.osei21@mailbox.example.",
+    "entities": [
+      {
+        "start": 3,
+        "end": 9,
+        "type": "NAME",
+        "text": "Farooq"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "type": "NAME",
+        "text": "Daniel"
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "type": "NAME",
+        "text": "Osei"
+      },
+      {
+        "start": 38,
+        "end": 53,
+        "type": "DATE",
+        "text": "August 10, 2026"
+      },
+      {
+        "start": 144,
+        "end": 158,
+        "type": "NAME",
+        "text": "Oluwaseun Osei"
+      },
+      {
+        "start": 160,
+        "end": 175,
+        "type": "PHONE",
+        "text": "+92 321 4723962"
+      },
+      {
+        "start": 177,
+        "end": 209,
+        "type": "EMAIL",
+        "text": "oluwaseun.osei21@mailbox.example"
+      }
+    ]
+  }
+]

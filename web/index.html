@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Veil: write clinical documents with cloud AI while patient identity stays on your computer. Gemini Nano finds identifiers on device; Gemini in the cloud only sees placeholders." />
+    <meta name="theme-color" content="#F3F6F5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1A19" media="(prefers-color-scheme: dark)" />
+    <title>Veil: private clinical documents</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315302E'/%3E%3Cpath d='M8 7h16M10 7v18M14 7v18M18 7v18M22 7v18' stroke='%23A9CFC4' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Atkinson+Hyperlegible+Mono:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="appbar">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" /><path d="M8 7h16M10 7v18M14 7v18M18 7v18M22 7v18" /></svg>
+        <span class="wordmark">Veil</span>
+        <span id="clinic-switch" class="clinic" hidden>
+          <span id="clinic-name"></span>
+          <button id="clinic-code-chip" type="button" class="code-chip" title="Copy clinic code"></button>
+        </span>
+      </div>
+
+      <nav id="tabs" class="tabs" aria-label="Sections" hidden>
+        <button type="button" data-tab="write" aria-current="page">Write</button>
+        <button type="button" data-tab="field">Field notes <span id="field-count" class="count" hidden></span></button>
+        <button type="button" data-tab="audit">Privacy audit</button>
+      </nav>
+
+      <div id="device" class="device" data-state="checking">
+        <span class="device-dot" aria-hidden="true"></span>
+        <div class="device-text">
+          <p id="device-status" role="status">Checking this browser…</p>
+          <progress id="device-progress" max="1" value="0" hidden></progress>
+        </div>
+        <button id="device-on" type="button" class="secondary small" hidden>Turn on private AI</button>
+        <button id="device-help" type="button" class="icon" aria-label="About private AI" title="About private AI">?</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- First run: create or join a clinic -->
+      <section id="view-setup" class="setup" hidden>
+        <div class="intro">
+          <h1>Write clinical letters with cloud AI. Keep patient identity on this computer.</h1>
+          <p class="lede">Veil hides names, dates, places and numbers in your note before anything goes online.
+            Gemini writes from placeholders. The real details are put back here, on your computer.</p>
+
+          <figure class="demo">
+            <div class="demo-row local">
+              <figcaption class="demo-label">Your note, on this computer</figcaption>
+              <p class="demo-note">Seen <mark class="pii t-DATE" data-label="date">12/03/2026</mark>.
+                <mark class="pii t-NAME" data-label="person">Amina Khan</mark>, 54, lives with her husband
+                <mark class="pii t-NAME" data-label="person">Tariq</mark> in <mark class="pii t-ADDRESS" data-label="place">Gulshan-e-Iqbal</mark>.</p>
+            </div>
+            <div class="demo-row cloud">
+              <p class="demo-label">What Gemini in the cloud receives</p>
+              <p class="demo-sent">Seen <span class="token">[DATE_1]</span>. <span class="token">[PERSON_1]</span>, 54, lives with her husband <span class="token">[PERSON_2]</span> in <span class="token">[ADDRESS_1]</span>.</p>
+            </div>
+          </figure>
+
+          <ol class="how">
+            <li>
+              <h2>Find</h2>
+              <p>Gemini Nano and built-in rules find identifying details <span class="where-local">on this computer</span>. You check them.</p>
+            </li>
+            <li>
+              <h2>Write</h2>
+              <p>Gemini <span class="where-cloud">in the cloud</span> writes the letter from the anonymized note.</p>
+            </li>
+            <li>
+              <h2>Restore</h2>
+              <p>The real details go back in <span class="where-local">on this computer</span>. The cloud never sees them.</p>
+            </li>
+          </ol>
+          <p class="hint">How well does it hide identity? <a href="/eval.html">See the evaluation</a>: 30 synthetic notes, 162 labelled identifiers, run in your browser.</p>
+        </div>
+
+        <div class="setup-panel">
+          <div class="setup-block">
+            <h2>New to Veil?</h2>
+            <p>Open a demo workspace with a synthetic patient note. No real data needed.</p>
+            <button id="demo" type="button" class="primary wide">Try Veil with a sample note</button>
+          </div>
+          <form id="create-form" class="setup-block">
+            <h2>Start a clinic workspace</h2>
+            <label for="clinic-input">Clinic name</label>
+            <input id="clinic-input" maxlength="60" placeholder="Riverside Family Clinic" autocomplete="organization" required />
+            <button type="submit" class="secondary wide">Create workspace</button>
+          </form>
+          <form id="join-form" class="setup-block">
+            <h2>Join your clinic</h2>
+            <label for="join-code">6-character clinic code</label>
+            <input id="join-code" class="code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="K7Q2MX" pattern="[A-Za-z0-9]{6}" required />
+            <button type="submit" class="secondary wide">Join clinic</button>
+          </form>
+          <p id="setup-error" class="error" role="alert"></p>
+        </div>
+      </section>
+
+      <!-- Write -->
+      <section id="view-write" class="workbench" hidden>
+        <div class="work">
+          <ol id="stepper" class="stepper" aria-label="Progress">
+            <li data-step="note"><button type="button" data-goto="note"><span class="step-n">1</span> Note</button></li>
+            <li data-step="review"><button type="button" data-goto="review"><span class="step-n">2</span> Review</button></li>
+            <li data-step="document"><button type="button" data-goto="document"><span class="step-n">3</span> Document</button></li>
+          </ol>
+
+          <!-- Step 1 -->
+          <section id="step-note" class="stage" aria-labelledby="note-title">
+            <div class="stage-head">
+              <h2 id="note-title">Clinical note</h2>
+              <button id="sample" type="button" class="link">Use a sample note</button>
+            </div>
+            <label for="note" class="visually-hidden">Clinical note</label>
+            <textarea id="note" rows="15" spellcheck="true" placeholder="Paste or type the consultation note, history or discharge details. Use synthetic notes only while you try Veil."></textarea>
+            <div class="stage-foot">
+              <button id="find" type="button" class="primary">Find identifying details</button>
+              <p id="find-hint" class="hint">Runs on this computer. Nothing is sent.</p>
+            </div>
+          </section>
+
+          <!-- Step 2 -->
+          <section id="step-review" class="stage" aria-labelledby="review-title" hidden>
+            <div class="stage-head">
+              <h2 id="review-title">Check what will be hidden</h2>
+              <button id="edit" type="button" class="link">Edit note</button>
+            </div>
+            <p id="origin-banner" class="banner" hidden></p>
+            <p class="hint">Each curtain hides a detail before anything goes online. Click a curtain to show text that isn't identifying. To hide something that was missed, select it and choose Hide.</p>
+            <div id="review" class="review" aria-label="Note with identifying details hidden"></div>
+            <div class="hide-bar">
+              <label for="hide-type">Hide selected text as</label>
+              <select id="hide-type">
+                <option value="NAME">Person</option>
+                <option value="ADDRESS">Place</option>
+                <option value="DATE">Date</option>
+                <option value="ID">Number or ID</option>
+              </select>
+              <button id="hide" type="button" class="secondary small">Hide</button>
+            </div>
+
+            <div class="compose">
+              <div class="compose-row">
+                <label for="doc-type">Write a</label>
+                <select id="doc-type"></select>
+                <span id="lang-wrap" class="lang" hidden>
+                  <label for="language">in</label>
+                  <select id="language">
+                    <option>English</option><option>Urdu</option><option>Arabic</option><option>Spanish</option>
+                    <option>French</option><option>Hindi</option><option>Portuguese</option><option>Chinese</option>
+                  </select>
+                </span>
+              </div>
+              <label id="confirm-wrap" class="confirm" hidden>
+                <input id="confirm" type="checkbox" />
+                <span>Private AI is off, so only built-in rules checked this note. Rules miss many names and places. I have checked every name and place myself.</span>
+              </label>
+              <div class="stage-foot">
+                <button id="write" type="button" class="primary" disabled>Write with Gemini</button>
+                <p id="write-hint" class="hint"></p>
+              </div>
+              <p id="write-error" class="error" role="alert"></p>
+            </div>
+          </section>
+
+          <!-- Step 3 -->
+          <section id="result" class="stage" aria-labelledby="doc-title" hidden>
+            <div class="stage-head">
+              <h2 id="doc-title">Document</h2>
+              <button id="back-review" type="button" class="link">Back to review</button>
+            </div>
+            <ul id="warnings" class="warnings" hidden></ul>
+            <div class="sheet">
+              <label for="output" class="visually-hidden">Document</label>
+              <textarea id="output" rows="20" spellcheck="true"></textarea>
+            </div>
+            <div class="stage-foot actions">
+              <button id="copy" type="button" class="primary">Copy document</button>
+              <button id="shorten" type="button" class="secondary" hidden>Make shorter, privately</button>
+              <button id="new-note" type="button" class="link">Start a new note</button>
+            </div>
+            <p class="disclaimer">Veil drafts only from what you wrote. Read every draft before you use it.</p>
+          </section>
+        </div>
+
+        <aside class="boundary" aria-label="What stays on this computer and what is sent">
+          <div class="curtain" aria-hidden="true"></div>
+          <div class="rail">
+            <section class="rail-block stays">
+              <h2>Stays on this computer</h2>
+              <p id="found-summary" class="rail-lead">Nothing checked yet.</p>
+              <ul id="stay-chips" class="chips"></ul>
+            </section>
+            <section class="rail-block leaves">
+              <h2>Sent to Gemini in the cloud</h2>
+              <p id="leave-meta" class="rail-lead">Nothing yet. Veil sends only the anonymized note, and only when you choose Write.</p>
+              <details id="leaving" hidden>
+                <summary>Show the exact text</summary>
+                <pre id="leaving-text"></pre>
+              </details>
+            </section>
+            <section class="rail-block where">
+              <h2>Where each step runs</h2>
+              <ol id="trail" class="trail"></ol>
+            </section>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Field notes from the Android app -->
+      <section id="view-field" class="page" hidden>
+        <div class="page-head">
+          <h1>Field notes</h1>
+          <p class="lede">Visit notes from health workers' phones. Each one was anonymized on the phone before it was sent. The real names stay on that phone.</p>
+        </div>
+        <ol id="field-list" class="rows"></ol>
+      </section>
+
+      <!-- Audit -->
+      <section id="view-audit" class="page" hidden>
+        <div class="page-head">
+          <h1>Privacy audit</h1>
+          <p class="lede">One entry for every document: what kinds of details were removed first, which detector found them, which model wrote it and how much anonymized text was sent. Entries can't be edited or deleted, and they never contain the note or the details.</p>
+        </div>
+        <dl id="audit-summary" class="summary"></dl>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">When</th><th scope="col">Document</th><th scope="col">Removed before sending</th><th scope="col">Found by</th><th scope="col">Written by</th><th scope="col" class="num">Characters sent</th></tr>
+            </thead>
+            <tbody id="audit-rows"></tbody>
+          </table>
+        </div>
+        <p class="footnote">Health workers join this clinic in the Veil Android app with the code <strong id="clinic-code"></strong>. <button id="switch-clinic" type="button" class="link">Switch to another clinic</button></p>
+      </section>
+
+      <div id="loading" class="loading" role="status">Opening Veil…</div>
+      <p id="fatal" class="error fatal" hidden>Veil couldn't start. Check your connection and refresh the page.</p>
+    </main>
+
+    <dialog id="ai-help" aria-labelledby="ai-help-title">
+      <form method="dialog" class="dialog">
+        <h2 id="ai-help-title">Private AI on this computer</h2>
+        <p>Veil uses Gemini Nano, the AI model built into Chrome, to find identifying details. The note is read on this computer and never sent for this step.</p>
+        <p id="ai-help-status" class="dialog-status"></p>
+        <h3>To turn it on</h3>
+        <ol>
+          <li>Use Chrome 139 or newer on a desktop or laptop (Windows, macOS, Linux or ChromeOS).</li>
+          <li>Open <code>chrome://flags/#prompt-api-for-gemini-nano-multimodal-input</code>, choose Enabled, and restart Chrome.</li>
+          <li>Come back and choose Turn on private AI. The first time, Chrome downloads the model.</li>
+        </ol>
+        <p class="hint">Without private AI, Veil still hides details with built-in rules, and asks you to check names and places yourself before anything is sent.</p>
+        <p class="hint">How much does private AI add? <a href="/eval.html">Run the evaluation</a> on 30 synthetic notes in this browser.</p>
+        <div class="dialog-actions"><button type="submit" class="primary">Done</button></div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

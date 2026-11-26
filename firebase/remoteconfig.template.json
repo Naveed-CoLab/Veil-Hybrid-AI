@@ -1,0 +1,29 @@
+{
+  "parameters": {
+    "writer_model": {
+      "defaultValue": { "value": "gemini-3.5-flash-lite" },
+      "description": "Cloud model that writes documents from anonymized notes",
+      "valueType": "STRING"
+    },
+    "allow_cloud": {
+      "defaultValue": { "value": "true" },
+      "description": "Clinic policy: allow cloud writing at all",
+      "valueType": "BOOLEAN"
+    },
+    "allow_without_device_ai": {
+      "defaultValue": { "value": "true" },
+      "description": "Clinic policy: allow cloud writing when only rules checked the note (the clinician must confirm a manual check)",
+      "valueType": "BOOLEAN"
+    },
+    "remove_types": {
+      "defaultValue": { "value": "NAME,DATE,AGE,PHONE,EMAIL,ID,ADDRESS,URL" },
+      "description": "Clinic policy: identifier types Veil removes before anything goes online",
+      "valueType": "STRING"
+    },
+    "on_device_model_option": {
+      "defaultValue": { "value": "PREVIEW" },
+      "description": "Android: PREVIEW (Gemini Nano 4 Full), PREVIEW_FAST (Gemini Nano 4 Fast) or STABLE",
+      "valueType": "STRING"
+    }
+  }
+}

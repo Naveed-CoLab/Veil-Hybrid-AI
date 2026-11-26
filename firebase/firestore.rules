@@ -1,0 +1,72 @@
+rules_version = '2';
+
+// Veil data model. Nothing identifying is stored.
+//   clinics/{code}                    name, ownerUid, memberUids[], createdAt
+//   clinics/{code}/audit/{id}         counts and settings for each cloud request (no text)
+//   clinics/{code}/fieldNotes/{id}    notes anonymized on a health worker's phone
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+
+    function isMember(code) {
+      return signedIn() &&
+        request.auth.uid in get(/databases/$(database)/documents/clinics/$(code)).data.memberUids;
+    }
+
+    function countsOk(m) {
+      return m is map && m.keys().hasOnly(['NAME', 'DATE', 'AGE', 'PHONE', 'EMAIL', 'ID', 'ADDRESS', 'URL']);
+    }
+
+    match /clinics/{code} {
+      allow create: if signedIn()
+        && code.matches('^[A-Z0-9]{6}$')
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.memberUids == [request.auth.uid]
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 60;
+
+      allow get: if signedIn() && request.auth.uid in resource.data.memberUids;
+
+      // Anyone with the code can add exactly themselves, and change nothing else.
+      allow update: if signedIn()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['memberUids'])
+        && !(request.auth.uid in resource.data.memberUids)
+        && request.auth.uid in request.resource.data.memberUids
+        && request.resource.data.memberUids.hasAll(resource.data.memberUids)
+        && request.resource.data.memberUids.size() == resource.data.memberUids.size() + 1;
+
+      allow delete: if signedIn() && resource.data.ownerUid == request.auth.uid;
+
+      match /audit/{id} {
+        allow read: if isMember(code);
+        allow create: if isMember(code)
+          && request.resource.data.keys().hasOnly(['docType', 'model', 'detector', 'entityCounts', 'manualAdded',
+               'manualRemoved', 'charsSent', 'origin', 'inferenceSource', 'createdBy', 'createdAt'])
+          && request.resource.data.createdBy == request.auth.uid
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.docType in ['referral', 'discharge', 'soap', 'patient']
+          && request.resource.data.detector in ['rules', 'rules+on_device', 'android_on_device']
+          && request.resource.data.origin in ['web', 'android']
+          && request.resource.data.model is string && request.resource.data.model.size() <= 60
+          && countsOk(request.resource.data.entityCounts)
+          && request.resource.data.charsSent is int;
+        allow update, delete: if false; // the audit trail is append-only
+      }
+
+      match /fieldNotes/{id} {
+        allow read: if isMember(code);
+        allow create: if isMember(code)
+          && request.resource.data.keys().hasOnly(['text', 'entityCounts', 'detector', 'inferenceSource', 'model', 'createdBy', 'createdAt'])
+          && (!('model' in request.resource.data) || (request.resource.data.model is string && request.resource.data.model.size() <= 60))
+          && request.resource.data.createdBy == request.auth.uid
+          && request.resource.data.createdAt == request.time
+          && request.resource.data.text is string
+          && request.resource.data.text.size() <= 6000
+          && countsOk(request.resource.data.entityCounts);
+        allow update, delete: if false;
+      }
+    }
+  }
+}

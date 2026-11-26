@@ -1,0 +1,21 @@
+{
+  "name": "veil-web",
+  "version": "1.0.0",
+  "description": "Veil clinical de-identification (Firebase AI Logic hybrid inference)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.mjs",
+    "eval": "node ../eval/run-rules.mjs"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "firebase": "13.2.0"
+  },
+  "devDependencies": {
+    "vite": "6.3.5"
+  },
+  "private": true,
+  "type": "module"
+}

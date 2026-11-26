@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Veil: how well does it hide patient identity?</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315302E'/%3E%3Cpath d='M8 7h16M10 7v18M14 7v18M18 7v18M22 7v18' stroke='%23A9CFC4' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Atkinson+Hyperlegible+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="appbar">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" /><path d="M8 7h16M10 7v18M14 7v18M18 7v18M22 7v18" /></svg>
+        <span class="wordmark">Veil</span>
+      </div>
+      <span></span>
+      <a href="/" class="back">Back to Veil</a>
+    </header>
+    <main class="eval">
+      <h1>How well does Veil hide patient identity?</h1>
+      <p class="lede">30 synthetic clinical notes with 162 labelled identifiers, all invented. Each note runs through Veil's detectors in this browser. Nothing is sent anywhere.</p>
+      <div class="actions">
+        <button id="run-rules" type="button" class="primary">Run built-in rules</button>
+        <button id="run-model" type="button" class="secondary">Run rules and Gemini Nano, on this computer</button>
+        <span id="status" class="hint" role="status"></span>
+      </div>
+
+      <div id="results" class="table-wrap" hidden>
+        <table>
+          <thead><tr id="results-head"><th scope="col">Identifier type</th></tr></thead>
+          <tbody id="results-body"></tbody>
+        </table>
+      </div>
+      <p class="hint">Caught means every character of the identifier was hidden. Left in the text counts identifiers that would still appear word for word in what is sent. Precision is the share of hidden spans that really were identifiers. In the app, the clinician reviews every note before anything is sent.</p>
+      <details>
+        <summary>Results as Markdown</summary>
+        <pre id="out" aria-live="polite"></pre>
+        <button id="copy" type="button" class="link" hidden>Copy results as Markdown</button>
+      </details>
+    </main>
+    <script type="module" src="/src/eval.js"></script>
+  </body>
+</html>
