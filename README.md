@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Veil: cloud AI for clinical paperwork. Patient identity stays on the device." width="100%">
+  <img src="docs/veil-banner.png" alt="Veil: cloud AI for clinical paperwork. Patient identity stays on the device." width="100%">
 </p>
 
 <p align="center">
