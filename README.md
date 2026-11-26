@@ -12,6 +12,32 @@
   <a href="android/"><b>Android app</b></a>
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center" width="140"><img src="docs/logos/firebase.png" width="76" alt="Firebase"><br><sub><b>Firebase</b></sub></td>
+    <td align="center" width="140"><img src="docs/logos/ai-logic.png" width="80" alt="Firebase AI Logic"><br><sub><b>Firebase AI Logic</b><br>Gemini Nano + Gemini</sub></td>
+    <td align="center" width="140"><img src="docs/logos/firestore.png" width="80" alt="Cloud Firestore"><br><sub><b>Cloud Firestore</b><br>audit and field notes</sub></td>
+    <td align="center" width="140"><img src="docs/logos/authentication.png" width="80" alt="Firebase Authentication"><br><sub><b>Firebase Authentication</b><br>anonymous sign-in</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Gemini%20Nano%20%28on%20device%29-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini Nano (on device)">
+  <img src="https://img.shields.io/badge/Gemini%20%28cloud%29-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini (cloud)">
+  <br>
+  <img src="https://img.shields.io/badge/Remote%20Config-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Remote Config">
+  <img src="https://img.shields.io/badge/App%20Check-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="App Check">
+  <img src="https://img.shields.io/badge/Firebase%20Hosting-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase Hosting">
+  <br>
+  <img src="https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Antigravity">
+</p>
+
 **Veil lets clinicians use cloud AI for paperwork without sending patient identity.** Gemini Nano finds names, dates, places and numbers on the clinician's own device. Gemini in the cloud writes the referral letter or discharge summary from placeholders. The real details are put back locally. On 30 synthetic notes, Gemini Nano cut identifiers left in the text **from 53 to 2**.
 
 Built for [#BuildHybridAI 2026](https://firebasehybridaihackathon.devpost.com/) with Firebase AI Logic hybrid inference.
