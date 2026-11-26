@@ -1,6 +1,7 @@
 package app.veil.ui
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -54,6 +55,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
@@ -68,6 +70,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import app.veil.R
 import app.veil.core.Span
 import app.veil.core.TOKEN_RE
 import app.veil.core.countByType
@@ -182,14 +185,7 @@ private fun MainScreen(state: UiState, vm: VeilViewModel) {
 @Composable
 private fun Wordmark() {
     Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(
-            Modifier.size(26.dp).clip(RoundedCornerShape(6.dp)).background(MaterialTheme.colorScheme.primary),
-            contentAlignment = Alignment.Center,
-        ) {
-            Row(horizontalArrangement = Arrangement.spacedBy(2.5.dp)) {
-                repeat(4) { Box(Modifier.width(2.dp).height(13.dp).background(Veil.colors.curtainPlace)) }
-            }
-        }
+        Image(painterResource(R.drawable.ic_veil_mark), contentDescription = null, modifier = Modifier.size(28.dp))
         Spacer(Modifier.width(8.dp))
         Text("Veil", fontWeight = FontWeight.ExtraBold, fontSize = 20.sp)
     }

@@ -1,7 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: the Veil curtain mark, centred in the safe zone. Background is @color/ink. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
-    <!-- The privacy curtain: a rail and four pleats -->
-    <path android:strokeColor="@color/curtain" android:strokeWidth="5" android:strokeLineCap="round"
-        android:pathData="M34,36 L74,36 M39,36 L39,76 M49,36 L49,76 M59,36 L59,76 M69,36 L69,76" />
+    <group android:translateX="25.2" android:translateY="23.4" android:scaleX="0.9" android:scaleY="0.9">
+        <path android:strokeColor="#E9EFED" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M13,15 H51" />
+        <path android:fillColor="#A9CFC4" android:pathData="M15,20 C19,32 26,43.5 32,50 C38,43.5 45,32 49,20 Z" />
+        <path android:strokeColor="#15302E" android:strokeAlpha="0.5" android:strokeWidth="2.2" android:strokeLineCap="round"
+            android:pathData="M22.5,20 C25,31 28.8,41 32,48 M41.5,20 C39,31 35.2,41 32,48 M32,20 V46.5" />
+        <path android:fillColor="#E9C58A" android:pathData="M28.2,50 A3.8,3.8 0 1 0 35.8,50 A3.8,3.8 0 1 0 28.2,50 Z" />
+    </group>
 </vector>

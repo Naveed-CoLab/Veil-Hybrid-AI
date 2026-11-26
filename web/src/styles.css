@@ -157,10 +157,8 @@ label { font-weight: 600; font-size: var(--t-sm); }
   backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
 }
 .brand { display: flex; align-items: center; gap: 0.6rem; min-width: 0; }
-.logo { width: 1.75rem; height: 1.75rem; flex: none; }
-.logo rect { fill: var(--ink); }
-.logo path { stroke: var(--curtain); stroke-width: 2.4; stroke-linecap: round; fill: none; }
-@media (prefers-color-scheme: dark) { .logo path { stroke: #0f1a19; } }
+.logo { width: 1.9rem; height: 1.9rem; flex: none; display: block; }
+@media (prefers-color-scheme: dark) { .logo .logo-bg { fill: #24433F; } }
 .wordmark { font-weight: 800; font-size: var(--t-md); letter-spacing: -0.02em; }
 .clinic { display: flex; align-items: center; gap: 0.5rem; padding-left: 0.8rem; margin-left: 0.2rem; border-left: 1px solid var(--line); color: var(--muted); min-width: 0; }
 #clinic-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 16rem; }

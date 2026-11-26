@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Veil mark: a privacy curtain gathered into a V by a tie. Same as docs/logos/veil-mark.svg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp" android:height="64dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#15302E"
+        android:pathData="M15,0 H49 A15,15 0 0 1 64,15 V49 A15,15 0 0 1 49,64 H15 A15,15 0 0 1 0,49 V15 A15,15 0 0 1 15,0 Z" />
+    <group android:name="curtain">
+        <path android:strokeColor="#E9EFED" android:strokeWidth="3.5" android:strokeLineCap="round" android:pathData="M13,15 H51" />
+        <path android:fillColor="#A9CFC4" android:pathData="M15,20 C19,32 26,43.5 32,50 C38,43.5 45,32 49,20 Z" />
+        <path android:strokeColor="#15302E" android:strokeAlpha="0.5" android:strokeWidth="2.2" android:strokeLineCap="round"
+            android:pathData="M22.5,20 C25,31 28.8,41 32,48 M41.5,20 C39,31 35.2,41 32,48 M32,20 V46.5" />
+        <path android:fillColor="#E9C58A" android:pathData="M28.2,50 A3.8,3.8 0 1 0 35.8,50 A3.8,3.8 0 1 0 28.2,50 Z" />
+    </group>
+</vector>
