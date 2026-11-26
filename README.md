@@ -48,7 +48,7 @@ Built for [#BuildHybridAI 2026](https://firebasehybridaihackathon.devpost.com/) 
 | Demo video | _add YouTube link_ |
 | Live app | https://veil-hybrid-ai-f1256.web.app (evaluation: [/eval.html](https://veil-hybrid-ai-f1256.web.app/eval.html)) |
 | Android test build | _add GitHub Release APK link_ |
-| Built with | Firebase AI Logic (Gemini Nano on device, Gemini in the cloud), Firestore, Authentication, Remote Config, App Check, Hosting. Developed in Google Antigravity, with help from Claude |
+| Built with | Firebase AI Logic (Gemini Nano on device, Gemini in the cloud), Firestore, Authentication, Remote Config, App Check, Hosting. Developed in Google Antigravity |
 
 ## The problem
 
@@ -180,7 +180,7 @@ flowchart LR
 - **Firebase AI Logic** hybrid inference: Gemini Nano in Chrome and Gemini Nano 4 on Android (on device), Gemini in the cloud
 - **Firebase**: App Check, Authentication, Firestore, Remote Config, Hosting
 - **Web**: plain JavaScript and Vite; **Android**: Kotlin and Jetpack Compose
-- **Tools**: developed in Google Antigravity, with AI coding help from Claude
+- **Tools**: developed in Google Antigravity
 
 ## Safety
 
