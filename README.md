@@ -45,9 +45,9 @@ Built for [#BuildHybridAI 2026](https://firebasehybridaihackathon.devpost.com/) 
 | | |
 |---|---|
 | Platforms | Web (Chrome, Gemini Nano) for clinicians, Android (Gemini Nano 4) for field health workers |
-| Demo video | _add YouTube link_ |
+| Demo video | https://youtu.be/LyOoy4NEMiY |
 | Live app | https://veil-hybrid-ai-f1256.web.app (evaluation: [/eval.html](https://veil-hybrid-ai-f1256.web.app/eval.html)) |
-| Android test build | _add GitHub Release APK link_ |
+| Android test build | [veil-android-v1.0.0.apk](https://github.com/Naveed-CoLab/Veil-Hybrid-AI/releases/tag/v1.0.0) (GitHub Release) |
 | Built with | Firebase AI Logic (Gemini Nano on device, Gemini in the cloud), Firestore, Authentication, Remote Config, App Check, Hosting. Developed in Google Antigravity |
 
 ## The problem

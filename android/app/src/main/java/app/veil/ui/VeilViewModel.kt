@@ -66,9 +66,9 @@ data class UiState(
     val canSend: Boolean get() = step == Step.REVIEW && !sending && (!needsConfirm || confirmed)
 }
 
-const val SAMPLE_NOTE = """Home visit, 14 Nov. Patient: Zainab Bibi, 67, lives alone in Korangi near the Al-Noor mosque. Swollen left ankle for 5 days, warm and red, no fever. Taking ibuprofen from the local shop. BP 148/90, pulse 92.
-Her neighbour Rashid (0321-7654321) helps with shopping and can bring her to clinic.
-Plan: please review for cellulitis or DVT. Asked Dr Hina Qureshi to see her on 18 Nov."""
+const val SAMPLE_NOTE = """Home visit, 11/14/2026. Patient: Margaret Wilson, 67, lives alone in Riverside near the First Baptist church. Swollen left ankle for 5 days, warm and red, no fever. Taking ibuprofen from the local store. BP 148/90, pulse 92.
+Her neighbor Robert (415-555-0178) helps with shopping and can bring her to clinic.
+Plan: please review for cellulitis or DVT. Asked Dr Laura Bennett to see her on 11/18/2026."""
 
 @OptIn(PublicPreviewAPI::class)
 class VeilViewModel(app: Application) : AndroidViewModel(app) {
