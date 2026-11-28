@@ -19,15 +19,15 @@ const plural = (n, word) => `${n} ${n === 1 ? word : TYPE_PLURAL[word] ?? `${wor
 const listCounts = (counts) => Object.entries(counts ?? {}).map(([t, n]) => plural(n, TYPE_LABEL[t] ?? t)).join(", ");
 const formatNumber = (n) => new Intl.NumberFormat("en").format(n);
 
-const SAMPLE = `Patient: Amina Khan    MRN: 00482913
-Seen 12/03/2026 in diabetes clinic.
+const SAMPLE = `Patient: Emily Carter    MRN: 00482913
+Seen 03/12/2026 in diabetes clinic.
 
-Amina is a 54-year-old woman with type 2 diabetes and hypertension. She lives with her husband Tariq in Gulshan-e-Iqbal and teaches at Bright Future School. She reports tingling in both feet for 2 months and blurred vision since February. HbA1c 9.1% (7.8% last year). BP 152/96. Monofilament: reduced sensation in both feet. Fundoscopy limited by small pupils.
+Emily is a 54-year-old woman with type 2 diabetes and hypertension. She lives with her husband David in Maple Grove and teaches at Lincoln Elementary School. She reports tingling in both feet for 2 months and blurred vision since February. HbA1c 9.1% (7.8% last year). BP 152/96. Monofilament: reduced sensation in both feet. Fundoscopy limited by small pupils.
 
 Medicines: Metformin 1 g twice daily, Amlodipine 5 mg daily.
-Her daughter Sana (0300-1234567) asked about diet support.
+Her daughter Sarah (415-555-0132) asked about diet support.
 
-Plan: refer to Dr Farooq, ophthalmology, for retinal screening. Podiatry referral. Start Empagliflozin 10 mg daily. Review on 4 April 2026.`;
+Plan: refer to Dr Miller, ophthalmology, for retinal screening. Podiatry referral. Start Empagliflozin 10 mg daily. Review on April 4, 2026.`;
 
 const state = {
   user: null,

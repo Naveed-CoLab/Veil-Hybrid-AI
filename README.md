@@ -63,7 +63,7 @@ Hybrid inference makes a third option possible: the part that touches identity r
 ## How it works
 
 1. **Find (on device).** Rules catch structured identifiers. Gemini Nano, running in Chrome on the clinician's computer, reads the note and finds what rules can't: names of patients, relatives and staff written in free text, towns, neighbourhoods and workplaces.
-2. **Review (clinician).** Every detail is shown under a highlighted "veil". The clinician clicks anything that isn't identifying, or selects anything missed and hides it. Name parts are linked: once "Amina Khan" is found, "Amina" and "Mrs Khan" are hidden too.
+2. **Review (clinician).** Every detail is shown under a highlighted "veil". The clinician clicks anything that isn't identifying, or selects anything missed and hides it. Name parts are linked: once "Emily Carter" is found, "Emily" and "Mrs Carter" are hidden too.
 3. **Replace (on device).** Details become consistent placeholders: `[PERSON_1]`, `[DATE_1]`, `[ID_1]`. The placeholder map never leaves the device. The clinician can open "What will leave this computer" and read the exact text that will be sent.
 4. **Write (cloud, with on-device fallback).** Gemini writes a referral letter, discharge summary, SOAP note or patient explanation (in other languages too) from the anonymized note only. It is told to copy placeholders, never guess them, and never add facts. If the cloud model is overloaded or the computer is offline, Gemini Nano writes the document on the computer from the same anonymized note, and the trail says so.
 5. **Restore (on device).** The real details are put back locally. Placeholders the model invented are flagged, and `[MISSING: ...]` gaps are listed for the clinician to fill.
